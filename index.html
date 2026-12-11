@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#07150d">
+  <title>FUT-ZONE - Toute l'actu du football</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="FUT-ZONE accueil">
+      <span class="brand-mark">FZ</span>
+      <span>FUT<span>-ZONE</span></span>
+    </a>
+    <nav class="nav" aria-label="Navigation principale">
+      <a class="active" href="#">Accueil</a>
+      <a href="#actu">Actualités</a>
+      <a href="#matches">Matchs</a>
+      <a href="#classement">Classements</a>
+    </nav>
+    <button class="menu-button" type="button" aria-label="Ouvrir le menu" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero" id="actu">
+      <article class="hero-main">
+        <img src="https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&fit=crop&w=1800&q=85" alt="Football stadium">
+        <div class="hero-shade"></div>
+        <div class="hero-content">
+          <span class="tag">À la une</span>
+          <h1>La nuit où tout bascule enfin</h1>
+          <p>Une finale de folie, cinq buts, zéro doute : l'Europe a trouvé son nouveau phénomène.</p>
+          <div class="hero-meta">
+            <span>CHAMPIONS LEAGUE</span>
+            <span>Il y a 18 min</span>
+          </div>
+        </div>
+      </article>
+
+      <aside class="live-card" id="matches">
+        <div class="live-head">
+          <div><span class="live-dot"></span> LIVE</div>
+          <span>JOUR 28</span>
+        </div>
+        <div class="scoreboard">
+          <div class="team">
+            <span class="crest crest-red">R</span>
+            <strong>RAYS FC</strong>
+          </div>
+          <div class="score"><strong>2</strong><span>67'</span><strong>1</strong></div>
+          <div class="team">
+            <span class="crest crest-blue">N</span>
+            <strong>NORTH UNITED</strong>
+          </div>
+        </div>
+        <button class="live-button" type="button">Suivre le match <span>→</span></button>
+      </aside>
+    </section>
+
+    <section class="ticker" aria-label="Dernières infos">
+      <span class="ticker-label">FLASH</span>
+      <div class="ticker-track">
+        <a href="#">Mercato : une bombe attendue avant minuit</a>
+        <a href="#">Premier League : les compositions sont tombées</a>
+        <a href="#">Les Bleus se préparent pour mars</a>
+        <a href="#">Classement : le nouveau leader</a>
+      </div>
+    </section>
+
+    <section class="news-section">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">DERNIÈRES INFOS</span>
+          <h2>Les gros titres</h2>
+        </div>
+        <a class="view-all" href="#">Tout voir <span>→</span></a>
+      </div>
+
+      <div class="news-grid">
+        <article class="news-card featured">
+          <a href="#">
+            <div class="card-image">
+              <img src="https://images.unsplash.com/photo-1579952363873-27f3bade9f55?auto=format&fit=crop&w=1000&q=85" alt="Ballon de football sur la pelouse">
+              <span class="tag dark">TRANSFERT</span>
+            </div>
+            <div class="card-copy">
+              <h3>Le mercato s'emballe : trois signatures attendues</h3>
+              <p>Les négociations entrent dans leur dernière ligne droite.</p>
+              <time>Il y a 32 min</time>
+            </div>
+          </a>
+        </article>
+
+        <article class="news-card">
+          <a href="#">
+            <div class="card-image">
+              <img src="https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?auto=format&fit=crop&w=900&q=85" alt="Supporters dans un stade">
+              <span class="tag dark">EUROPE</span>
+            </div>
+            <div class="card-copy">
+              <h3>Les affiches européennes qui font trembler</h3>
+              <time>Il y a 1 h</time>
+            </div>
+          </a>
+        </article>
+
+        <article class="news-card">
+          <a href="#">
+            <div class="card-image">
+              <img src="https://images.unsplash.com/photo-1553778263-73a83bab9b0c?auto=format&fit=crop&w=900&q=85" alt="Match de football">
+              <span class="tag dark">ANALYSE</span>
+            </div>
+            <div class="card-copy">
+              <h3>Pourquoi ce milieu a changé la donne</h3>
+              <time>Il y a 2 h</time>
+            </div>
+          </a>
+        </article>
+      </div>
+    </section>
+
+    <section class="standings" id="classement">
+      <div class="standings-head">
+        <div>
+          <span class="eyebrow">SAISON 2025—26</span>
+          <h2>Classement</h2>
+        </div>
+        <button type="button">Premier League <span>⌄</span></button>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>#</th><th>Club</th><th>J</th><th>Diff.</th><th>Pts</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>1</td><td><span class="mini-crest blue"></span><strong>North United</strong></td><td>28</td><td>+41</td><td><strong>67</strong></td></tr>
+            <tr><td>2</td><td><span class="mini-crest red"></span><strong>Rays FC</strong></td><td>28</td><td>+36</td><td><strong>64</strong></td></tr>
+            <tr><td>3</td><td><span class="mini-crest green"></span><strong>Green Athletic</strong></td><td>28</td><td>+29</td><td><strong>58</strong></td></tr>
+            <tr><td>4</td><td><span class="mini-crest gold"></span><strong>Royal City</strong></td><td>28</td><td>+22</td><td><strong>54</strong></td></tr>
+            <tr><td>5</td><td><span class="mini-crest white"></span><strong>West London</strong></td><td>28</td><td>+17</td><td><strong>49</strong></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand footer-brand" href="#"><span class="brand-mark">FZ</span><span>FUT<span>-ZONE</span></span></a>
+    <p>Le football, partout. Tout le temps.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
